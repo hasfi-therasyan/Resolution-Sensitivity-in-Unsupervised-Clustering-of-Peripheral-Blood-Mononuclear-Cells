@@ -1,0 +1,8 @@
+data/*.h5ad
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/figures/*.png
+results/tables/*.csv
+!results/figures/.gitkeep
+!results/tables/.gitkeep
